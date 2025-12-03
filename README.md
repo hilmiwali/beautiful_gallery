@@ -1,4 +1,4 @@
-# Beautiful Gallery
+# Beautiful Gallery - https://hilmiwali.github.io/beautiful_gallery/
 
 ## Features
 
@@ -19,7 +19,7 @@
 
 ## 🚀 Live Demo
 
-Visit the live site: [Your GitHub Pages URL will be here]
+Visit the live site: (https://hilmiwali.github.io/beautiful_gallery/)
 
 ## 📁 Project Structure
 
