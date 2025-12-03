@@ -1,16 +1,14 @@
-# 👻 Beautiful Gallery - Horror Image Gallery
+# Beautiful Gallery
 
-A creepy, horror-themed image gallery that displays random scary ghost images with automatic rotation and eerie sound effects.
+## Features
 
-## 🎃 Features
-
-- **Random Image Display**: Shows 12 random horror images from a collection of 38+ scary images
-- **Auto-Refresh**: Images automatically change every 3 seconds
-- **Horror Sound**: Continuous looping ambient horror sound for maximum scary atmosphere
-- **Responsive Design**: Works perfectly on desktop, tablet, and mobile devices
-- **Dark Theme**: Pure black background with blood-red accents
-- **No Scrolling**: Everything fits within the viewport - no escape!
-- **Splash Screen**: Warning screen before entering the haunted gallery
+- **Random Image Display**
+- **Auto-Refresh**
+- **Beautiful Sound**
+- **Responsive Design**
+- **Dark Theme**
+- **No Scrolling**
+- **Splash Screen**
 
 ## 🖥️ Layout
 
@@ -27,14 +25,14 @@ Visit the live site: [Your GitHub Pages URL will be here]
 
 ```
 beautiful_gallery/
-├── index.html          # Main HTML file
-├── style.css           # Horror-themed styles
-├── script.js           # Image rotation and audio logic
-├── images/             # Horror ghost images (38+ images)
-│   ├── ghost1.jpeg
-│   ├── ghost2.jpeg
+├── index.html          
+├── style.css           
+├── script.js           
+├── images/             
+│   ├── 1.jpeg
+│   ├── 2.jpeg
 │   └── ...
-└── sounds/             # Horror sound effects
+└── sounds/             
     └── horror-ambient.wav
 ```
 
@@ -47,14 +45,14 @@ beautiful_gallery/
 
 ## 🔊 Audio
 
-The site includes looping horror ambient sound that plays automatically after entering through the splash screen. Users cannot mute the sound for maximum horror experience! 😈
+The site includes looping ambient sound that plays automatically after entering through the splash screen. Users cannot mute the sound for maximum experience! 😈
 
 ## 💻 How to Use
 
 1. Clone this repository
 2. Open `index.html` in your browser
-3. Click "ENTER IF YOU DARE" on the splash screen
-4. Enjoy the horror! 👻
+3. Click "ENTER" on the splash screen
+4. Enjoy!
 
 ## 📝 Customization
 
@@ -62,15 +60,4 @@ To add more images:
 1. Add your images to the `images/` folder
 2. Update the `ALL_IMAGES` array in `script.js`
 3. Adjust `SHOW_COUNT` if you want to display more/fewer images
-
-## ⚠️ Warning
-
-This site contains scary images and eerie sounds. Not recommended for the faint of heart! 🩸
-
-## 📄 License
-
-Feel free to use this project for your own horror-themed galleries!
-
 ---
-
-**Made with 🩸 and screams**
